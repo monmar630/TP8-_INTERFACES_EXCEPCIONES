@@ -1,0 +1,2 @@
+parte1_ecommerce.modelos.Pedido$Estado
+parte1_ecommerce.modelos.Pedido
